@@ -1,0 +1,4 @@
+risk_id,asset,risk,likelihood,impact,proposed_controls,context
+R-01,VPN gateway,Unauthorized remote access,High,High,"MFA; least privilege; access reviews",Fictional academic scenario
+R-02,SCADA,Water-treatment disruption,High,Very High,"IT/OT segmentation; controlled access",Fictional academic scenario
+R-03,Billing database,Customer data theft,Very High,High,"Encryption; RBAC; database logging",Fictional academic scenario
